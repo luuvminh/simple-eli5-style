@@ -1,0 +1,13 @@
+{
+  "name": "max-personal",
+  "owner": {
+    "name": "Max"
+  },
+  "plugins": [
+    {
+      "name": "simple-eli5-style",
+      "source": "./",
+      "description": "Giọng trả lời đơn giản: câu ngắn, coi người đọc như trẻ 5 tuổi, giải thích ngay từ chuyên ngành."
+    }
+  ]
+}
